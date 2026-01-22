@@ -1,105 +1,78 @@
-🧪 OrangeHRM Automation – Playwright
+# 🧪 OrangeHRM Automation – Playwright
 
-This project is an automated test suite built with Playwright to validate the main functionalities of the OrangeHRM Demo application:
+Automated UI tests for the **OrangeHRM Demo** application using **Playwright**.  
+This project is part of my **QA Automation portfolio**.
 
-🔗 https://opensource-demo.orangehrmlive.com/
+🔗 **Demo site:** https://opensource-demo.orangehrmlive.com/
 
-It is designed as a QA portfolio project, following industry best practices for:
+---
 
-Test automation
+## 🚀 Tech Stack
 
-Test structure
+- Playwright  
+- TypeScript  
+- Node.js  
+- Dotenv  
 
-Secure handling of credentials
+---
 
-CI-ready execution
+## 📁 Project Structure
 
-🚀 Tech Stack
-
-Playwright
-
-TypeScript
-
-Node.js
-
-Dotenv (for environment variables)
-
-📂 Project Structure
+```
 orangehrm-playwright/
-│
 ├── tests/
-│   ├── login/
-│   │   ├── login.spec.ts
-│   │   └── invalid-login.spec.ts
-│
+│   └── login/
 ├── pages/
-│   └── LoginPage.ts
-│
 ├── fixtures/
-│   └── auth.fixture.ts
-│
 ├── .env.example
 ├── playwright.config.ts
-├── package.json
 └── README.md
+```
+---
+## 🔐 Credentials Setup
 
-🔐 Credentials Management
+1.Credentials are stored securely using environment variables.
+2.Create a .env file in the root folder
 
-Credentials are stored using environment variables for security.
+Add your credentials:
 
-Create a .env file in the root of the project:
+```
+ORANGEHRM_USERNAME=Test
+ORANGEHRM_PASSWORD=test123
+```
 
-ORANGEHRM_USERNAME=Admin
-ORANGEHRM_PASSWORD=admin123
+⚠️ The ```.env``` file is ignored by Git and must not be committed.
 
-
-This file is not committed to Git.
-
-An example file is provided:
-
-.env.example
-
-▶️ How to Run Tests
+---
+## ▶️ Run the tests
 
 Install dependencies:
 
-npm install
-
+```npm install```
 
 Run all tests:
 
-npx playwright test
+```npx playwright test```
 
+Run with UI mode:
 
-Run tests in UI mode:
+```npx playwright test --ui```
 
-npx playwright test --ui
+---
 
-🧪 Test Coverage
+## 🧪 Test Coverage
 
-Currently the project covers:
+<mark>Currently the project covers: <mark>
 
-Login with valid credentials
+- Login with valid credentials
+- Login with invalid credentials
+- UI validation for error messages
+- Session handling after login
+- Page redirection after authentication
 
-Login with invalid credentials
+**More test scenarios will be added progressively.**
+---
+## 👤 Author
 
-UI validation for error messages
-
-Session handling after login
-
-Page redirection after authentication
-
-More test scenarios will be added progressively.
-
-🧠 QA Best Practices Applied
-
-✔ Page Object Model
-✔ Data isolation using environment variables
-✔ No hardcoded credentials
-✔ Reusable login fixtures
-✔ Clear and maintainable test structure
-
-👤 Author
-
-Santiago Espindola
-QA Tester | Automation Engineer
+**Santiago Espindola**
+QA Tester & Automation Engineer
