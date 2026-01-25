@@ -10,8 +10,8 @@ test('User can login with valid credentials', async ({ page }) => {
 
   await loginPage.goto();
   await loginPage.login(
-    process.env.ORANGEHRM_USERNAME!,
-    process.env.ORANGEHRM_PASSWORD!
+    process.env.ORANGE_USERNAME!,
+    process.env.ORANGE_PASSWORD!
   );
 
   await expect(page).toHaveURL(ROUTES.dashboard);
@@ -43,8 +43,8 @@ test('User remains logged in after page refresh and cannot access login page aga
 
   await loginPage.goto();
   await loginPage.login(
-    process.env.ORANGEHRM_USERNAME!,
-    process.env.ORANGEHRM_PASSWORD!
+    process.env.ORANGE_USERNAME!,
+    process.env.ORANGE_PASSWORD!
   );
 
   // Ensure user is logged in
