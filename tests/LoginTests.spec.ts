@@ -1,7 +1,6 @@
 import test, { expect } from "@playwright/test";
 import { LoginPage } from "../pages/LoginPage";
-import { ROUTES } from "../utils/ROUTES";
-
+import { ROUTES } from '../utils/routes';
 test.describe('Login test cases', () => {
 
 

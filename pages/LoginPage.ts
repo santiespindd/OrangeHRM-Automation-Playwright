@@ -1,5 +1,5 @@
 import { Page, Locator } from '@playwright/test';
-import { ROUTES } from '../utils/ROUTES';
+import { ROUTES } from '../utils/routes';
 
 export class LoginPage {
   readonly page: Page;
